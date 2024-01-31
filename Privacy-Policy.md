@@ -1,4 +1,4 @@
-Oleksandr Berezhnyi built the WhatTheCodec app as an Open Source app. This Application is provided by Alexander Berezhnoi at no cost and is intended to be used as is.
+Oleksandr Berezhnyi built the WhatTheCodec app as an Open Source app. This Application is provided by Oleksandr Berezhnyi at no cost and is intended to be used as is.
 
 This page is used to inform visitors regarding my policies with the collection, use and disclosure of Personal Information if anyone decided to use my Application.
 
